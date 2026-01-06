@@ -1,0 +1,4 @@
+ascon==0.0.9
+awsiotsdk>=1.11.0
+awscrt>=0.19.20
+python-dotenv>=1.0.1
